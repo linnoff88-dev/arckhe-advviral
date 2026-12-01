@@ -1,6 +1,6 @@
 # advviral
 
-[![advviral — Radar Direito](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-advviral/guia/)
+[![advviral — Radar Direito](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-advviral/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -14,7 +14,7 @@ Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckh
 
 ## Como funciona
 
-1. **Coleta:** lista os vídeos dos canais de `canais.json` (só metadados, yt-dlp), baixa o áudio e transcreve localmente (ARCKHÉvox, Whisper large-v3).
+1. **Coleta:** lista os vídeos dos canais de `canais.json` (só metadados, yt-dlp), baixa o áudio e transcreve localmente (arckhevox, Whisper large-v3).
 2. **Roteiro:** o `claude -p` (assinatura, sem API) lê as transcrições e grava três arquivos:
    - `base.md`: cada fato ou número, quem disse, o vídeo e o trecho literal;
    - `roteiro.json`: falas e visuais;
@@ -63,12 +63,12 @@ Se aparecer em destaque outro advogado ou jurista consolidado e confiável, o si
 - Lei, prazo, valor e decisão do STF só como foram ditos; proposta de lei é chamada de proposta.
 - Política e caso criminal: atribuídos, sem lado, ninguém é culpado antes de condenação. Propaganda do escritório fica de fora.
 - "Não substitui orientação de um advogado." em todo vídeo.
-- Fala no tom do Nei ("você"), com números e anos por extenso. Fim: gancho de comentário e CTA de gestão de agentes de IA no ARCKHÉ AI.
+- Fala no tom do Nei ("você"), com números e anos por extenso. Fim: gancho de comentário e CTA de gestão de agentes de IA no https://linnoff88-dev.github.io/arckhe-advviral.
 
 ## Requisitos
 
 - yt-dlp
-- ARCKHÉvox (`~/projetos/ARCKHÉvox`)
+- arckhevox (`~/projetos/arckhevox`)
 - cardshorts (voz Chatterbox `nei`)
 - Node com Playwright (`motor/node_modules` → link para o do eventosextremospub)
 - ffmpeg

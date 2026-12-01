@@ -1,6 +1,6 @@
 # advviral
 
-[![advviral — Law Radar](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-advviral/guia/en/)
+[![advviral — Law Radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-advviral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
