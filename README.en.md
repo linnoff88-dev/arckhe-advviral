@@ -1,12 +1,12 @@
 # advviral
 
-[![advviral — Law Radar](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-advviral/guia/en/)
+[![advviral — Law Radar](https://linnoff88-dev.github.io/arckhe-advviral/guia/)](https://linnoff88-dev.github.io/arckhe-advviral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## What it is
 
-advviral is a system that automatically makes short videos (9:16) about what Brazil’s biggest YouTube lawyers have said in their videos about people’s rights: consumer rights, social security, labor, debt and banks, real estate, family, and scams. It watches YouTube videos through their transcripts, separates the facts, figures, and controversies, and puts together a video with large animated numbers, the source of each data point on screen, and commentary by Nei (avatar). Everything is reported and attributed; nothing becomes advice for your specific case, and proposed legislation is called a proposal. It does not replace guidance from a lawyer. It runs on a computer with a GPU, using Claude Code and HeyGen subscriptions. It is a sibling of [saudeviral](https://github.com/linnoff88-dev/saudeviral) and [finviral](https://github.com/linnoff88-dev/finviral) (same engine, different topic).
+advviral is a system that automatically makes short videos (9:16) about what Brazil’s biggest YouTube lawyers have said in their videos about people’s rights: consumer rights, social security, labor, debt and banks, real estate, family, and scams. It watches YouTube videos through their transcripts, separates the facts, figures, and controversies, and puts together a video with large animated numbers, the source of each data point on screen, and commentary by Nei (avatar). Everything is reported and attributed; nothing becomes advice for your specific case, and proposed legislation is called a proposal. It does not replace guidance from a lawyer. It runs on a computer with a GPU, using Claude Code and HeyGen subscriptions. It is a sibling of [saudeviral](https://github.com/linnoff88-dev/arckhe-saudeviral) and [finviral](https://github.com/linnoff88-dev/arckhe-finviral) (same engine, different topic).
 
 ## 📖 User guide
 

@@ -1,12 +1,12 @@
 # advviral
 
-[![advviral — Radar Derecho](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-advviral/guia/es/)
+[![advviral — Radar Derecho](https://linnoff88-dev.github.io/arckhe-advviral/guia/)](https://linnoff88-dev.github.io/arckhe-advviral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## Qué es
 
-advviral es un sistema que crea, de forma automática, vídeos cortos (9:16) sobre lo que dijeron en sus vídeos los abogados más importantes de YouTube en Brasil acerca de los derechos de las personas: consumidores, pensiones, trabajo, deudas y bancos, vivienda, familia y estafas. Revisa los vídeos de YouTube mediante transcripciones, separa los hechos, las cifras y las polémicas, y monta un vídeo con cifras grandes animadas, la fuente de cada dato en pantalla y Nei comentando (avatar). Todo se relata y se atribuye; nada se convierte en consejo para tu caso, y las propuestas de ley se identifican como propuestas. No sustituye la orientación de un abogado. Se ejecuta en un ordenador con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [saudeviral](https://github.com/linnoff88-dev/saudeviral) y [finviral](https://github.com/linnoff88-dev/finviral) (el mismo motor, otro tema).
+advviral es un sistema que crea, de forma automática, vídeos cortos (9:16) sobre lo que dijeron en sus vídeos los abogados más importantes de YouTube en Brasil acerca de los derechos de las personas: consumidores, pensiones, trabajo, deudas y bancos, vivienda, familia y estafas. Revisa los vídeos de YouTube mediante transcripciones, separa los hechos, las cifras y las polémicas, y monta un vídeo con cifras grandes animadas, la fuente de cada dato en pantalla y Nei comentando (avatar). Todo se relata y se atribuye; nada se convierte en consejo para tu caso, y las propuestas de ley se identifican como propuestas. No sustituye la orientación de un abogado. Se ejecuta en un ordenador con GPU, con las suscripciones de Claude Code y HeyGen. Es el hermano de [saudeviral](https://github.com/linnoff88-dev/arckhe-saudeviral) y [finviral](https://github.com/linnoff88-dev/arckhe-finviral) (el mismo motor, otro tema).
 
 ## 📖 Guía de uso
 
