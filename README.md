@@ -63,7 +63,7 @@ Se aparecer em destaque outro advogado ou jurista consolidado e confiável, o si
 - Lei, prazo, valor e decisão do STF só como foram ditos; proposta de lei é chamada de proposta.
 - Política e caso criminal: atribuídos, sem lado, ninguém é culpado antes de condenação. Propaganda do escritório fica de fora.
 - "Não substitui orientação de um advogado." em todo vídeo.
-- Fala no tom do Nei ("você"), com números e anos por extenso. Fim: gancho de comentário e CTA de gestão de agentes de IA no https://linnoff88-dev.github.io/arckhe-advviral.
+- Fala no tom do Nei ("você"), com números e anos por extenso. Fim: gancho de comentário e CTA de gestão de agentes de IA no https://linnoff88-dev.github.io/arckhe-advviral/
 
 ## Requisitos
 
